@@ -31,7 +31,16 @@
 ──────── · .𖥔 ݁ ˖ · ────────
 
 <!-- GIF -->
-<img src="https://64.media.tumblr.com/d57e01dcb15571a5127ef3024cb4ff33/35d7bcbf1a61bcb5-2f/s500x750/4df57e964acf124dc8ad20dfe6ca113221e0f72b.gif" width="240" alt="Visual" />
+<img src="https://media.tenor.com/KmCKePmlCPcAAAA1/zero-day.gif" width="240" alt="Visual" />
+
+
+
+
+
+
+</div>
+<!-- GIF -->
+<img src="https://tenor.com/fr/view/zero-day-elliotiscool-tcc-gif-3054585989120565799" width="240" alt="Visual" />
 
 
 

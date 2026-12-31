@@ -26,7 +26,7 @@
 
 
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=15&duration=3400&pause=1000&color=7A7A80&center=true&vCenter=true&width=360&height=28&lines=1,2,3+go?+%C2%B7++or...;1, +2, +go?" alt="Typing subtitle" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=15&duration=3400&pause=1000&color=7A7A80&center=true&vCenter=true&width=360&height=28&lines=1,2,3+go?+%C2%B7++or...;1,+2,+go?" alt="Typing subtitle" />
 
 ──────── · .𖥔 ݁ ˖ · ────────
 

@@ -1,10 +1,15 @@
 # saintwithdirtyhands
 <div align="center">
 
+<!-- Header Image (above top visual) -->
+<img src="https://64.media.tumblr.com/5bb3de2bfa496a3eb12a20e0581ad200/d600011efe3d12f9-1f/s1280x1920/4b9fbf5475632f3a62594dc6be2986d85a2cae9c.png" width="480" alt="Header visual" />
+
+<br/><br/>
+
 <!-- Top Image (above banner) -->
 <img src="https://64.media.tumblr.com/2374d41e40b681bbad5637c4f0dda76b/34c8e7fe5412843b-c4/s1280x1920/e8555e9888e5d94a816e81452e141bb19b502973.png" width="240" alt="Top visual" />
 
-
+<br/><br/>
 
 <!-- Main Banner -->
 <img src="https://64.media.tumblr.com/27a1bf49bcf01dfe6959812f875cbd3f/51f3195d444d4968-fc/s1280x1920/78fdad48a04ed377b78f2845b635b3544fdbc120.png" width="480" alt="Banner" />
@@ -25,11 +30,18 @@
 <br/>
 
 <!-- GIF 1 -->
-<img src="https://media.tenor.com/KmCKePmlCPcAAAA1/zero-day.gif" width="240" alt="Visual" />
+<img src="https://media.tenor.com/KmCKePmlCPcAAAA1/zero-day.gif" width="240" alt="Visual" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=15&duration=3400&pause=1000&color=7A7A80&center=true&vCenter=true&width=360&height=28&lines=%E1%8F%83%EA%AB%80%CA%80%F0%91%84%9C%20%C6%8A%CE%B1%E1%83%A7.%E1%90%9F.%E1%90%9F.%E1%90%9F" alt="Zero Day subtitle" />
 
 <br/><br/>
 
 <!-- GIF 2 -->
-<img src="https://tenor.com/fr/view/zero-day-elliotiscool-tcc-gif-3054585989120565799.gif" width="240" alt="Visual 2" />
+<img src="https://tenor.com/fr/view/zero-day-elliotiscool-tcc-gif-3054585989120565799.gif" width="240" alt="Visual 2" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=15&duration=3400&pause=1000&color=7A7A80&center=true&vCenter=true&width=360&height=28&lines=%E1%82%BA%E2%84%B9v%EA%AB%80%20%C9%B1%EA%AB%80%20%CE%B1%20%E1%83%A7%EA%AB%80%F0%9D%9A%82." alt="Give me a yes subtitle" />
+
+<br/><br/>
+
+<!-- Footer Image (matching header visual) -->
+<img src="https://64.media.tumblr.com/5bb3de2bfa496a3eb12a20e0581ad200/d600011efe3d12f9-1f/s1280x1920/4b9fbf5475632f3a62594dc6be2986d85a2cae9c.png" width="480" alt="Footer visual" />
 
 </div>

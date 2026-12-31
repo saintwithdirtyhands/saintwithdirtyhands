@@ -45,7 +45,7 @@
 <img src="https://media.tenor.com/KmCKePmlCPcAAAA1/zero-day.gif" width="240" alt="Visual" /><br/>
 <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=15&duration=3400&pause=1000&color=7A7A80&center=true&vCenter=true&width=360&height=28&lines=%E1%8F%83%EA%AB%80%CA%80%F0%91%84%9C%20%C6%8A%CE%B1%E1%83%A7.%E1%90%9F.%E1%90%9F.%E1%90%9F" alt="Zero Day subtitle" />
 
-<br/><br/>
+<br/>
 
 <!-- GIF 2 -->
 <img src="https://tenor.com/fr/view/zero-day-elliotiscool-tcc-gif-3054585989120565799.gif" width="240" alt="Visual 2" /><br/>

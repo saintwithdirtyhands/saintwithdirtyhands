@@ -40,7 +40,7 @@
 
 </div>
 <!-- GIF -->
-<img src="https://tenor.com/fr/view/zero-day-elliotiscool-tcc-gif-3054585989120565799" width="240" alt="Visual" />
+<img src="https://tenor.com/fr/view/zero-day-elliotiscool-tcc-gif-3054585989120565799.gif" width="240" alt="Visual" />
 
 
 

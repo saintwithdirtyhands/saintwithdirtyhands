@@ -1,1 +1,41 @@
+# walfie
+<div align="center">
 
+<!-- Top Image (above banner) -->
+<img src="https://64.media.tumblr.com/2374d41e40b681bbad5637c4f0dda76b/34c8e7fe5412843b-c4/s1280x1920/e8555e9888e5d94a816e81452e141bb19b502973.png" width="240" alt="Top visual" />
+
+
+
+
+
+<!-- Main Banner -->
+<img src="https://64.media.tumblr.com/27a1bf49bcf01dfe6959812f875cbd3f/51f3195d444d4968-fc/s1280x1920/78fdad48a04ed377b78f2845b635b3544fdbc120.png" width="480" alt="Banner" />
+
+
+
+
+
+<b>[ωα⎝ƒiꫀ]</b>
+
+
+
+
+<sub>[they/them] · [18 / gimme a yes.]</sub>
+
+
+
+
+
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=15&duration=3400&pause=1000&color=7A7A80&center=true&vCenter=true&width=360&height=28&lines=soft+sketches+%C2%B7+quiet+days;just+existing+here" alt="Typing subtitle" />
+
+──────── · .𖥔 ݁ ˖ · ────────
+
+<!-- GIF -->
+<img src="https://64.media.tumblr.com/d57e01dcb15571a5127ef3024cb4ff33/35d7bcbf1a61bcb5-2f/s500x750/4df57e964acf124dc8ad20dfe6ca113221e0f72b.gif" width="240" alt="Visual" />
+
+
+
+
+
+
+</div>

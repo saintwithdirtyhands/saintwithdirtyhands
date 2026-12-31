@@ -7,7 +7,19 @@
 <br/><br/>
 
 <!-- Top Image (above banner) -->
-<img src="https://64.media.tumblr.com/2374d41e40b681bbad5637c4f0dda76b/34c8e7fe5412843b-c4/s1280x1920/e8555e9888e5d94a816e81452e141bb19b502973.png" width="240" alt="Top visual" />
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://media.tenor.com/N6__05devMcAAAAi/pixel-pink.gif" width="48" alt="deco" />
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://64.media.tumblr.com/2374d41e40b681bbad5637c4f0dda76b/34c8e7fe5412843b-c4/s1280x1920/e8555e9888e5d94a816e81452e141bb19b502973.png" width="240" alt="Top visual" />
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://media.tenor.com/N6__05devMcAAAAi/pixel-pink.gif" width="48" alt="deco" />
+    </td>
+  </tr>
+</table>
 
 <br/><br/>
 

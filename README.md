@@ -29,7 +29,7 @@
 <br/>
 
 <b>[ωα⎝ƒiꫀ]</b><br/>
-<sub>[they/them] · [18 / gimme a yes.]</sub>
+<sub>[they/them] · [18 / asexual]</sub>
 
 <br/>
 

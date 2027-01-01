@@ -60,7 +60,7 @@
 
 <!-- GIF 2 -->
 <img src="https://tenor.com/fr/view/zero-day-elliotiscool-tcc-gif-3054585989120565799.gif" width="240" alt="Visual 2" /><br/>
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=15&duration=3400&pause=1000&color=7A7A80&center=true&vCenter=true&width=360&height=28&lines=%E1%82%BA%E2%84%B9v%EA%AB%80%20%C9%B1%EA%AB%80%20%CE%B1%20%E1%83%A7%EA%AB%80%F0%9D%9A%82." alt="Give me a yes subtitle" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=15&duration=3400&pause=1000&color=FEE5BD&center=true&vCenter=true&width=360&height=28&lines=%E1%82%BA%E2%84%B9v%EA%AB%80%20%C9%B1%EA%AB%80%20%CE%B1%20%E1%83%A7%EA%AB%80%F0%9D%9A%82." alt="Give me a yes subtitle" />
 
 <br/>
 

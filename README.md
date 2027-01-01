@@ -4,7 +4,7 @@
 <!-- Header Image (above top visual) -->
 <img src="https://64.media.tumblr.com/5bb3de2bfa496a3eb12a20e0581ad200/d600011efe3d12f9-1f/s1280x1920/4b9fbf5475632f3a62594dc6be2986d85a2cae9c.png" width="480" alt="Header visual" />
 
-<br/>
+<br/><br/>
 
 <!-- Top Image (above banner) -->
 <table>
@@ -21,7 +21,7 @@
   </tr>
 </table>
 
-<br/>
+<br/><br/>
 
 <!-- Main Banner -->
 <img src="https://64.media.tumblr.com/27a1bf49bcf01dfe6959812f875cbd3f/51f3195d444d4968-fc/s1280x1920/78fdad48a04ed377b78f2845b635b3544fdbc120.png" width="480" alt="Banner" />

@@ -54,7 +54,7 @@
 
 <!-- GIF 1 -->
 <img src="https://media.tenor.com/KmCKePmlCPcAAAA1/zero-day.gif" width="240" alt="Visual" /><br/>
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=15&duration=3400&pause=1000&color=7A7A80&center=true&vCenter=true&width=360&height=28&lines=%E1%8F%83%EA%AB%80%CA%80%F0%91%84%9C%20%C6%8A%CE%B1%E1%83%A7.%E1%90%9F.%E1%90%9F.%E1%90%9F" alt="Zero Day subtitle" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=15&duration=2200&pause=1200&color=4A4A50&center=true&vCenter=true&width=52&height=28&lines=%E1%8F%83%EA%AB%80%CA%80%F0%91%84%9C" alt="Zero" /><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=15&duration=2200&pause=1200&color=C93B3B&center=true&vCenter=true&width=76&height=28&lines=%C6%8A%CE%B1%E1%83%A7.%E1%90%9F.%E1%90%9F.%E1%90%9F" alt="Day" />
 
 <br/>
 

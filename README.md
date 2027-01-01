@@ -46,7 +46,7 @@
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31yuqr42zpctqlwz67iuk2s3j6eu&cover_image=true&theme=spotify-embed&border_radius=15&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false" width="320" alt="Spotify" />
 </a>
 
-<br/>
+<br/><br/>
 
 <!-- GIF 1 -->
 <img src="https://media.tenor.com/KmCKePmlCPcAAAA1/zero-day.gif" width="240" alt="Visual" /><br/>

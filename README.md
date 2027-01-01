@@ -41,6 +41,13 @@
 
 <br/>
 
+<!-- Spotify -->
+<a href="https://github.com/kittinan/spotify-github-profile">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31yuqr42zpctqlwz67iuk2s3j6eu&cover_image=true&theme=compact&border_radius=12&background_color=0d1117&bar_color=7a7a80&show_offline=true&interchange=false&profanity=false&hide_remaster=false" width="380" alt="Spotify" />
+</a>
+
+<br/>
+
 <!-- GIF 1 -->
 <img src="https://media.tenor.com/KmCKePmlCPcAAAA1/zero-day.gif" width="240" alt="Visual" /><br/>
 <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=15&duration=3400&pause=1000&color=7A7A80&center=true&vCenter=true&width=360&height=28&lines=%E1%8F%83%EA%AB%80%CA%80%F0%91%84%9C%20%C6%8A%CE%B1%E1%83%A7.%E1%90%9F.%E1%90%9F.%E1%90%9F" alt="Zero Day subtitle" />

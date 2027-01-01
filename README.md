@@ -46,11 +46,11 @@
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31yuqr42zpctqlwz67iuk2s3j6eu&cover_image=true&theme=default&border_radius=12&background_color=0d1117&bar_color=7a7a80&show_offline=true&interchange=false&profanity=false&hide_remaster=false" width="380" alt="Spotify" />
 </a>
 
-<br/>
+<br/><br/>
 
 ──────── · .𖥔 ݁ ˖ · ────────
 
-<br/>
+<br/><br/>
 
 <!-- GIF 1 -->
 <img src="https://media.tenor.com/KmCKePmlCPcAAAA1/zero-day.gif" width="240" alt="Visual" /><br/>
